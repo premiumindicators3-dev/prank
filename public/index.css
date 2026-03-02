@@ -1,0 +1,140 @@
+.header{
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    box-shadow: 0 4px 2px -2px rgba(0, 0, 0, 0.2);
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f3f6fb, #e6ecf5);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+/* Page Wrapper */
+.page-wrapper {
+    width: 100%;
+    padding: 20px;
+}
+
+/* Card */
+.card {
+    border: 1px solid gray;
+    background: #ffffff;
+    max-width: 500px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+/* Header */
+.card-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.card-header h1 {
+
+    
+    color: white;
+    background: linear-gradient(107deg, rgb(25, 51, 90), rgb(105, 122, 152)), url("college.png");
+    padding: 20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin: 0;
+    font-size: 28px;
+    /* color: #1a237e; */
+    font-weight: 600;
+}
+
+/* Form */
+.result-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Form Group */
+.form-group {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+}
+
+.form-group label span {
+    color: red;
+}
+
+/* Input & Select */
+input,
+select {
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccd2e0;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: #1a237e;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(26, 35, 126, 0.1);
+}
+
+/* Button */
+.submit-btn {
+
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #1E19F5;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #0d1452;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .card {
+        padding: 25px;
+    }
+
+    .card-header h1 {
+        font-size: 22px;
+    }
+}
